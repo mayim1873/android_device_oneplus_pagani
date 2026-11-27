@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/custom_pagani.mk
+    $(LOCAL_DIR)/uwu_pagani.mk
